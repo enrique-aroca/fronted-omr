@@ -1,0 +1,18 @@
+{
+  "name": "omr-frontend",
+  "main": "./worker/index.js",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
